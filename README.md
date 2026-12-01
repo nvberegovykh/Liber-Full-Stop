@@ -13,7 +13,13 @@ The landing presents the separate products in the **Full Stop** collection:
 - **Wal.P** — 12 × 8-inch creative control console for 3D and BIM workflows
 - **Form / Field** — listed as a separate product; detailed specifications are intentionally omitted here
 
-The sensing language is intentionally high level. This concept does not specify validated measurements, medical use, or performance claims.
+## Product destinations
+
+- Wal.K: https://github.com/nvberegovykh/Wal.K
+- Wal.P: https://nvberegovykh.github.io/walp-creative-console/
+- Form / Field: https://github.com/nvberegovykh/form-field-chair
+
+The sensing language is intentionally high level. This concept does not specify validated measurements, a medical use, or performance claims.
 
 ## Run locally
 
@@ -22,7 +28,7 @@ Open `index.html` in a browser. The page has no build step or third-party depend
 ## Files
 
 - `index.html`, `styles.css`, `script.js` — responsive landing page
-- `assets/wal-s-hero.png` — campaign image with two materials and branching ornament
+- `assets/wal-s-hero.png` — updated campaign image with two materials and branching ornament
 - `assets/wal-k-footwear.png` — Wal.K footwear render from its product concept
 - `assets/wal-p-console.png` — Wal.P console render from its product concept
 - `assets/mark.svg` — LIBER favicon
